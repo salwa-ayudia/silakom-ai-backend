@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+models/*.joblib
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
