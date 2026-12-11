@@ -1,0 +1,7 @@
+{
+  "lab": "Lab Pemrograman",
+  "className": "XI TKJ 1",
+  "subject": "Sistem IoT",
+  "studentCount": 25,
+  "purpose": "Praktik membuat sistem penyiraman tanaman otomatis menggunakan Arduino dan sensor"
+}
